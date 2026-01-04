@@ -1,0 +1,39 @@
+Dear Editors of the Journal of Machine Learning Research,
+
+I am pleased to submit our manuscript "Specialist Ensembles for Cost-Sensitive Imbalanced Classification: When Detecting Minority Cases Matters Most" for consideration.
+
+SUMMARY
+
+This paper addresses imbalanced classification in cost-sensitive scenarios where missing minority instances carries severe consequences. We introduce SpecialistEns, which creates ensemble members with heterogeneous prediction biases through strategic resampling.
+
+KEY CONTRIBUTIONS
+
+1. THEORETICAL: We prove a recall improvement bound (Theorem 4):
+   ΔRecall ≥ (√H/σ) · φ(B̄/σ)
+   and derive a critical threshold H* that predicts when specialization helps.
+
+2. EMPIRICAL VALIDATION: Our ablation study shows theory-guided weighting improves recall on 9/14 datasets with 0 degradations (+2.0% mean improvement).
+
+3. COMPREHENSIVE EVALUATION: We compare against 12 baselines on 22 datasets (including KEEL with IR up to 41:1), with proper statistical analysis (Friedman test, Nemenyi post-hoc).
+
+4. PRACTICAL GUIDANCE: Clear recommendation—use SpecialistEns when C_FN/C_FP ≥ 5.
+
+WHY JMLR
+
+This work combines rigorous theory with extensive experiments, providing both scientific insight (bias heterogeneity as the key mechanism) and practical value (cost-sensitive decision criterion). The theoretical framework explains when and why specialist ensembles work, filling a gap in the imbalanced learning literature.
+
+PRIOR PUBLICATION
+
+This work has not been published or submitted elsewhere.
+
+REPRODUCIBILITY
+
+All code and data are available at: [GitHub URL to be added upon acceptance]
+
+Thank you for considering our submission.
+
+Sincerely,
+Francisco Parra
+Departamento de Ingeniería Informática
+Universidad de Santiago de Chile
+francisco.parra.o@usach.cl
