@@ -28,7 +28,7 @@ This work has not been published or submitted elsewhere.
 
 REPRODUCIBILITY
 
-All code and data are available at: [GitHub URL to be added upon acceptance]
+All code and data are available at: https://github.com/franciscoparrao/specialist-ensemble-imbalanced
 
 Thank you for considering our submission.
 
