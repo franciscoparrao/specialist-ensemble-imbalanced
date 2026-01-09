@@ -18,6 +18,16 @@ KEY CONTRIBUTIONS
 
 4. PRACTICAL GUIDANCE: Clear recommendation—use SpecialistEns when C_FN/C_FP ≥ 5.
 
+SUGGESTED ACTION EDITORS
+
+We suggest the following action editors based on their expertise in ensemble methods, classification, and statistical learning:
+
+1. Rahul Mazumder (MIT) - Expertise in boosting and decision tree ensembles
+2. Maya Gupta (Google) - Expertise in ensembles, fairness, and interpretability
+3. Zico Kolter (Carnegie Mellon) - Expertise in machine learning and optimization
+4. Sanjoy Dasgupta (UC San Diego) - Expertise in classification and clustering
+5. Peter Bartlett (UC Berkeley) - Expertise in statistical learning theory
+
 WHY JMLR
 
 This work combines rigorous theory with extensive experiments, providing both scientific insight (bias heterogeneity as the key mechanism) and practical value (cost-sensitive decision criterion). The theoretical framework explains when and why specialist ensembles work, filling a gap in the imbalanced learning literature.
@@ -25,6 +35,10 @@ This work combines rigorous theory with extensive experiments, providing both sc
 PRIOR PUBLICATION
 
 This work has not been published or submitted elsewhere.
+
+CONFLICTS OF INTEREST
+
+The authors declare no conflicts of interest with any of the suggested action editors.
 
 REPRODUCIBILITY
 
